@@ -71,6 +71,16 @@ To update, install the new APK over the old one. Your settings stay. The menus a
 
 Good light helps the camera see your hand.
 
+## Opening other Android apps
+
+Opening other apps in Batash VR's floating windows currently requires [Shizuku](https://shizuku.rikka.app/). Batash VR does not support this feature without Shizuku or by using root directly.
+
+1. Install Shizuku and follow its [official setup guide](https://shizuku.rikka.app/guide/setup/).
+2. Start Shizuku with Wireless debugging on Android 11 or newer, or choose Shizuku's root mode on a rooted phone. Root mode still requires Shizuku to be installed and running.
+3. Open Batash VR and try the app windows.
+
+This integration has not been tested and may not work on every phone. Do not grant root access to Batash VR; root mode, when available, is for starting Shizuku.
+
 ## Known problems
 
 - In 0.26 hand tracking inside the game Kopa can be worse than before.
@@ -80,7 +90,7 @@ Good light helps the camera see your hand.
 - The phone gets warm. Version 0.26 used about 15% of the battery an hour and reached 40 °C.
 - Mouse, keyboard and controller have not been tried on a real phone yet.
 - The "Computer" button does not work yet for visitors: it needs a Windows program that is not published.
-- Opening your other phone apps in a window needs Shizuku. We have not tested it, and [one user reports](../../issues/7) that the apps do not open.
+- Opening your other phone apps in a window needs Shizuku. We have not tested it, and [one user reports](https://github.com/P-Tanjim/batash-vr/issues/7) that the apps do not open.
 - Walking around works only roughly, and not at all inside the places.
 
 ## Privacy

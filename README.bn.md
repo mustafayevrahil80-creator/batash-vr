@@ -45,6 +45,16 @@
 
 আলো ভালো থাকলে হাত ভালো ধরে। জানা সমস্যাগুলো [ইংরেজি পাতায়](README.md#known-problems) আছে।
 
+## অন্য Android অ্যাপ খোলা
+
+Batash VR-এর ভাসমান জানালায় অন্য অ্যাপ খুলতে এখন [Shizuku](https://shizuku.rikka.app/) লাগে। Shizuku ছাড়া বা সরাসরি root দিয়ে এই সুবিধা এখন চলে না।
+
+1. Shizuku ইনস্টল করে তাদের [সেটআপ নির্দেশনা](https://shizuku.rikka.app/guide/setup/) অনুসরণ করুন।
+2. Android 11 বা নতুন হলে Wireless debugging দিয়ে Shizuku চালু করুন। ফোন root করা থাকলে Shizuku-এর root mode-ও ব্যবহার করতে পারেন। Root mode-এও Shizuku ইনস্টল ও চালু থাকতে হবে।
+3. Batash VR খুলে ভাসমান জানালায় অ্যাপ চালিয়ে দেখুন।
+
+এই সুবিধা পরীক্ষা করা হয়নি, তাই সব ফোনে কাজ নাও করতে পারে। Batash VR-কে root access দেবেন না; root mode থাকলে সেটি Shizuku চালু করার জন্য।
+
 ## সাহায্য আর নতুন খবর
 
 আটকে গেলে, সমস্যা পেলে বা আইডিয়া থাকলে [Batash VR এর Discord সার্ভারে](https://discord.gg/nnP5bwHVqQ) লিখুন। নতুন ভার্সনের খবরও আগে সেখানেই পাবেন।
